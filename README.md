@@ -1,33 +1,47 @@
-# 👋 Olá, eu sou o Adriel!
-
-Sou físico teórico e, atualmente, doutorando em **Física Teórica e Computacional aplicada à Cosmologia**. Minha pesquisa é focada no problema da energia escura, na expansão cósmica e na resolução da **tensão da Constante de Hubble ($H_0$)**.
-
----
-
-### O que eu faço?
-- **Modelagem Teórica:** Desenvolvimento de modelos cosmológicos modificados matematicamente e fisicamente consistentes, com foco em **Gravidade Teleparalela** e suas extensões.
-- **Cosmologia Observacional:** Análise de dados e vínculo de parâmetros cosmológicos usando dados reais de Supernovas (SNIa), Cronômetros Cósmicos (CC), Oscilações Acústicas de Bárions (BAO) e Radiação Cósmica de Fundo (CMB) através de inferência Bayesiana.
-- **Ciência de Dados & Machine Learning:** Desenvolvimento de modelos de **Machine Learning em geral** (regressão, classificação, *ensemble*/*gradient boosting* e redes neurais) aplicados a problemas variados — como risco de crédito, negócios e predição —, além de técnicas de ML e geração/análise de **Mock Data** aplicadas à cosmologia.
-- **Big Data & Processamento Distribuído:** Manipulação de grandes volumes de dados e construção de fluxos analíticos escaláveis utilizando **PySpark** e **Databricks**.
-- **Business Intelligence & Análise de Dados:** Construção de dashboards interativos, modelagem de dados complexos com **DAX** e tratamento/automação de ETL avançado com linguagem **M** no **Power BI**.
-- **Expandindo Horizontes:** Tenho um profundo interesse em **Machine Learning e Ciência de Dados de maneira geral**. Meu objetivo atual é desenvolver e documentar **projetos de diversos tipos** para aprimorar minhas habilidades práticas e explorar o potencial dos dados além dos modelos teóricos tradicionais.
-
----
-
-### Tecnologias
-- **Linguagens:** **Python** | **Julia** | **Wolfram Mathematica** | **SQL** | **DAX** | **M**
-- **Machine Learning & Modelagem:** Regressão, Classificação, Gradient Boosting, Deep Learning, Engenharia de Atributos e Validação Temporal (*Out-of-Time*).
-- **Estatística & Dados:** Monte Carlo Markov Chains (MCMC), Inferência Bayesiana, Geração de Mocks, Análise Exploratória de Dados.
-- **Big Data & Cloud:** **PySpark** | **Databricks**
-- **Business Intelligence:** Power BI, Power Query, Modelagem em DAX, Transformação de Dados em M.
-- **Foco Atual:** Métodos de Machine Learning & Deep Learning aplicados a problemas que envolvam risco de crédito.
-
----
-
-### Toolbox
-
-**Languages & Scientific Computing** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat&logo=julia&logoColor=white) ![Wolfram Mathematica](https://img.shields.io/badge/Wolfram%20Mathematica-DD1111?style=flat&logo=wolfram&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=singlestore&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logoColor=black) ![M Language](https://img.shields.io/badge/M%20Language-0078D4?style=flat&logoColor=white)
-
-**Data Science, ML & Big Data** ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat&logo=scipy&logoColor=white) ![emcee](https://img.shields.io/badge/emcee%20(MCMC)-24292E?style=flat&logo=python&logoColor=2196F3) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-
-**Tools & Platforms** ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?style=flat&logo=jupyter&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Power Query](https://img.shields.io/badge/Power%20Query-005A60?style=flat&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+<div align="center">
+Oi, eu sou o Adriel 👋
+Cientista/Analista de Dados Júnior | Risco de Crédito e Machine Learning
+Físico teórico e doutorando em Física Teórica e Computacional aplicada à Cosmologia
+</div>
+Uso estatística, modelagem e programação para transformar dados em decisões. Minha pesquisa em cosmologia envolve inferência bayesiana, MCMC e análise de dados observacionais; nos projetos de dados, aplico essa base principalmente a risco de crédito, comportamento de clientes e predição.
+🎯 Busco uma oportunidade remota júnior em Ciência ou Análise de Dados, especialmente em crédito e setor financeiro.
+📊 Trabalho com Python, SQL, análise exploratória, engenharia de variáveis e validação de modelos.
+💳 Desenvolvo projetos de PD, LGD, ECL/Expected Loss, behavior, precificação baseada em risco e churn.
+🔭 Pesquiso energia escura, expansão cósmica e a tensão da constante de Hubble \(H_0\), com foco em gravidade teleparalela e cosmologia observacional.
+🌱 Estou aprofundando PySpark e estatística aplicada a machine learning. Já iniciei no Databricks, mas ainda não domino completamente; também já mexi com Power BI e DAX, sem ser especialista.
+Projetos em destaque
+Precificação de crédito baseada em risco
+Modelos de PD e LGD para compor a taxa de juros de acordo com o risco do cliente, com política de valor sugerido e decisão. PD com AUC de 0,8292 e LGD com \(R^2\) de 0,8964.
+Aumento de limite de crédito
+Modelo behavior comparando LightGBM e regressão logística com WoE, com seleção de variáveis por IV e avaliação por AUC, Gini, KS, Brier e PSI. LightGBM com AUC de 0,8280.
+Expected Loss / ECL
+Projeto de perda esperada em crédito, combinando componentes de risco para estimar a perda associada à carteira.
+Modelo de churn
+Pipeline completo com tratamento de duplicatas, nulos, textos inconsistentes e valores absurdos, seguido de Random Forest com escolha de limiar na validação. No teste: ROC-AUC de 0,8387 e PR-AUC de 0,5829.
+Cosmologia observacional
+Vínculo de parâmetros cosmológicos com dados observacionais e inferência bayesiana.
+Stacks
+Dados e machine learning
+!Python
+!SQL
+!Pandas
+!NumPy
+!SciPy
+!Scikit-Learn
+!LightGBM
+![PySpark](https://img.shields.io/badge/PySpark%20(aprendendo)-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks%20(iniciando)-FF3621?style=flat&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI%20(j%C3%A1%20mexi)-F2C811?style=flat&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX%20(j%C3%A1%20mexi)-F2C811?style=flat&logoColor=black)
+Computação científica
+!Julia
+!Wolfram Mathematica
+![emcee](https://img.shields.io/badge/emcee%20(MCMC)-24292E?style=flat&logo=python&logoColor=2196F3)
+Ferramentas
+!Jupyter
+!VS Code
+!Git
+!GitHub
+!SQLite
+O que você encontra aqui
+Projetos documentados de ponta a ponta: definição do problema, tratamento dos dados, prevenção de vazamento, engenharia de variáveis, validação, interpretação das métricas e leitura do resultado para a decisão.
