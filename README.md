@@ -1,6 +1,5 @@
 <div align="center">
 
-
 # Oi, eu sou o Adriel 👋
 
 ### Cientista/Analista de Dados Júnior | Risco de Crédito e Machine Learning
@@ -33,20 +32,15 @@ Pipeline completo com tratamento de duplicatas, nulos, textos inconsistentes e v
 
 ### [Cosmologia observacional](https://github.com/Adriel-Oliveira17/Joint-Cosmological-Constraints-CDM)
 Vínculo de parâmetros cosmológicos com dados observacionais e inferência bayesiana.
+
 ## Stacks
 
-**Dados e machine learning**
+[![Minhas stacks](https://skillicons.dev/icons?i=py,mysql,sklearn,sqlite,julia,vscode,git,github&theme=dark)](https://skillicons.dev)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=singlestore&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat&logo=scipy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-aprendendo-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-iniciando-FF3621?style=flat&logo=databricks&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-ja_mexi-F2C811?style=flat&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-ja_mexi-F2C811?style=flat&logoColor=black)
+Python · SQL · Pandas · NumPy · SciPy · Scikit-Learn · LightGBM · Wolfram Mathematica · Jupyter · VS Code
 
-**Computação científica**
+Em desenvolvimento: PySpark, Databricks e Julia. Já usei Power BI e DAX, mas não sou especialista.
 
-![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat&logo=julia&logoColor=white) ![Wolfram Mathematica](https://img.shields.io/badge/Wolfram_Mathematica-DD1111?style=flat&logo=wolfram&logoColor=white) ![emcee](https://img.shields.io/badge/emcee-MCMC-24292E?style=flat&logo=python&logoColor=2196F3)
-
-**Ferramentas**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?style=flat&logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-O que você encontra aqui
+## O que você encontra aqui
 
 Projetos documentados de ponta a ponta: definição do problema, tratamento dos dados, prevenção de vazamento, engenharia de variáveis, validação, interpretação das métricas e leitura do resultado para a decisão.
