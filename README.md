@@ -35,7 +35,7 @@ Vínculo de parâmetros cosmológicos com dados observacionais e inferência bay
 
 ## Stacks
 
-[![Minhas stacks](https://skillicons.dev/icons?i=py,mysql,sklearn,sqlite,julia,vscode,git,github&theme=dark)](https://skillicons.dev)
+[![Minhas stacks](https://skillicons.dev/icons?i=py,sklearn,sqlite,julia,vscode,github&theme=dark)](https://skillicons.dev)
 
 Python · SQL · Pandas · NumPy · SciPy · Scikit-Learn · LightGBM · Wolfram Mathematica · Jupyter · VS Code
 
